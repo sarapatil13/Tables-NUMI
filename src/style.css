@@ -4,3 +4,81 @@
 @media(max-width:780px){.topbar{padding:0 16px;height:66px}.top-actions{gap:8px}.streak{font-size:0;padding:8px}.streak svg{width:17px}.profile-pill{font-size:0;padding:5px}.main{padding:0 14px;margin-top:5px}.hero{grid-template-columns:1fr;min-height:590px}.hero-copy{padding:32px 25px 0}.hero h1{font-size:38px}.hero-art{min-height:270px}.numi{left:43%;bottom:42px;transform:scale(.85)}.rainbow{top:35px}.buddy-label{bottom:184px}.quick-row{gap:9px}.quick-card{padding:12px;gap:8px}.quick-card strong{font-size:11px}.quick-card small{font-size:9px}.quick-icon{width:33px;height:33px}.section-head h2{font-size:16px}.world-grid{grid-template-columns:repeat(5,1fr);gap:8px}.world-card{height:77px}.stats-row{gap:7px}.stat-card{padding:10px 7px;grid-template-columns:25px 1fr}.stat-card b{font-size:15px}.stat-card label{font-size:8px}.bottom-callout{padding:13px;gap:9px}.callout-art{font-size:23px}.bottom-callout h3{font-size:12px}.bottom-callout p{font-size:9px}.soft-button{padding:9px;font-size:0;gap:3px}.soft-button svg{width:18px}.lesson-layout{grid-template-columns:1fr}.side-note{display:none}.lesson-panel{padding:23px 18px}.lesson-panel h1{font-size:26px}.numi-small{right:12px;font-size:38px}.group{min-width:60px;padding:9px}.table-lines{gap:5px}.table-lines button{padding:8px;font-size:10px}.games-grid{grid-template-columns:repeat(2,1fr);gap:9px}.game-tile{min-height:150px;padding:14px}.game-illustration{font-size:34px}.parent-heading{padding:18px}.parent-heading h1{font-size:23px}.parent-stats{grid-template-columns:repeat(2,1fr);gap:7px}.parent-grid{grid-template-columns:1fr}.parent-card{max-height:450px}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;height:58px;background:#fffcf7;border-top:1px solid #efe9e0;z-index:9;justify-content:space-around}.mobile-nav button{background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#9992a2;font-size:9px}.mobile-nav svg{width:18px;height:18px}.app footer{padding-bottom:68px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 .feed-play,.keypad-play,.count-play{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:16px auto}.drop-monster{display:flex;flex-direction:column;align-items:center;justify-content:center;width:138px;height:112px;border:2px dashed #d3b7e8;border-radius:22px;background:#fff7fb;font-size:40px}.drop-monster small{font-size:10px;color:#897b91;margin-top:5px}.keypad-play{max-width:330px}.keypad-play input{width:140px;border:2px solid #e3d9f0;border-radius:12px;padding:11px;text-align:center;background:white}.number-pad{display:grid;grid-template-columns:repeat(5,38px);gap:5px}.number-pad button,.count-play>button:not(.primary){height:38px;width:38px;border-radius:11px;background:#fff;border:1px solid #ebe3d8;font-weight:800}.count-play b{min-width:85px;font:800 16px Nunito;color:#625777}.count-play .primary{font-size:11px;padding:10px 12px}.count-play .small-hint{flex-basis:100%}.game-choice small{display:block;font-size:12px;color:#746981;margin-top:4px}.world-card:disabled{cursor:not-allowed}
+
+/* Table Trail visual direction: cool periwinkle surfaces, ink navy and bold indigo. */
+:root{font-family:'DM Sans',sans-serif;color:#26325b;background:#eef3ff;font-weight:500}
+body{background:#eef3ff;color:#26325b}
+.app{background:radial-gradient(ellipse at 50% -12%,#fff 0,#eef3ff 58%);}
+.topbar{max-width:1100px;height:82px}
+.brand{color:#26325b}
+.brandmark{background:#4458c4;box-shadow:0 5px 12px #4458c433}
+.brand small,.world-progress,.step-count{color:#7782a8}
+.streak{color:#8a641d;background:#fff2cf}
+.profile-pill{border-color:#dce4fa;box-shadow:0 3px 12px #33427c0b}
+.main{max-width:1080px;margin-top:12px}
+.hero{background:#e8edff;border:1px solid #dce4fc;border-radius:30px;box-shadow:0 12px 35px #344b9610;min-height:340px}
+.hero-copy{padding-left:48px}
+.eyebrow{color:#5367c6}
+.hero h1,.learning-page h1,.games-hero h1,.parent-heading h1{color:#26325b}
+.hero h1 em,.learning-page h1 em,.parent-heading h1 em{color:#4458c4}
+.hero-copy p,.games-hero p{color:#687499}
+.primary{background:#4458c4;box-shadow:0 5px 0 #32439c,0 10px 18px #4458c426;border-radius:17px;padding:13px 22px}
+.primary:hover{background:#384cac;transform:translateY(-2px)}
+.hero-art{background:linear-gradient(#dceeff 0 58%,#d8edc6 58%)}
+.quick-card,.stat-card,.lesson-panel,.side-note,.game-stage,.parent-stats>div,.parent-card{border:1px solid #dce4f5;box-shadow:0 7px 22px #344b960a}
+.quick-card{border-radius:18px}
+.quick-card:hover,.world-card:hover,.game-tile:hover{box-shadow:0 12px 26px #344b961a}
+.quick-icon.purple{background:#e8eaff;color:#4458c4}
+.quick-icon.peach{background:#fff0df;color:#be7840}
+.section-head h2{color:#26325b}
+.world-grid{gap:11px}
+.world-card{height:91px;border:1px solid #dbe5fa;border-radius:17px;background:#e3f1ff;color:#33416c;box-shadow:0 3px 0 #d3e3f7;}
+.world-card b{font:800 15px Nunito}
+.wc2{background:#fff2d9;border-color:#f3e4c6;box-shadow:0 3px 0 #ecdfc4}
+.wc3{background:#dcf4f3;border-color:#cce8e8;box-shadow:0 3px 0 #c7e4e4}
+.wc4{background:#ffe8eb;border-color:#f3d9de;box-shadow:0 3px 0 #efd5dc}
+.wc5{background:#eee9ff;border-color:#ddd5f8;box-shadow:0 3px 0 #d9d1f1}
+.wc6{background:#e5f5e5;border-color:#d3e8d5;box-shadow:0 3px 0 #d1e4d1}
+.world-dot{background:#5367c6;width:5px;height:5px}
+.stat-card{border-radius:18px;padding:16px 18px}
+.stat-card b,.parent-stats b{color:#26325b}
+.stat-card label,.parent-stats span{color:#7782a0}
+.bottom-callout{background:#e5edff;border:1px solid #d7e2fc;border-radius:22px;padding:18px 21px}
+.bottom-callout p{color:#6d7899}
+.soft-button{color:#4458c4;border:1px solid #e1e7f6;border-radius:14px;padding:12px 16px}
+.soft-button:disabled{color:#9198b0;cursor:not-allowed}
+footer{color:#8390b2}
+.mobile-nav{background:#f8faff;border-color:#dce4f5}
+.mobile-nav button{color:#7782a0}
+.mobile-nav button:focus-visible{color:#4458c4}
+.back-button{color:#627098}
+.lesson-badge{background:#e3f4eb;color:#477458}
+.lesson-progress{background:#dfe5f6}
+.lesson-progress i,.progress-line i{background:#5367c6}
+.lesson-panel,.side-note{border-radius:24px}
+.group{background:#e8f3ff;color:#34436e}
+.group-tag{color:#6677ad}
+.equation-callout{background:#fff2d9;color:#594a30}
+.table-lines button{background:#f1f4ff;color:#34436e;border:1px solid #e6ebf8}
+.table-lines button:hover{background:#e6ebff}
+.recite-card,.quiz-card{background:#eef1ff;border:1px solid #e2e7fa}
+.secondary,.finish-button{background:#e7eaff;color:#4458c4}
+.answer-row input,.keypad-play input{border-color:#cbd4f1;color:#26325b}
+.answer-row input:focus-visible,.keypad-play input:focus-visible{outline-color:#5367c6}
+.games-hero{padding-top:20px}
+.game-tile{border:1px solid #dce4f5;border-radius:22px;box-shadow:0 5px 0 #e0e6f5}
+.game-stage{border-radius:27px;overflow:hidden}
+.game-score{background:#e9edff;color:#26325b}
+.game-score b{color:#4458c4}
+.game-scene{background:linear-gradient(180deg,#f6f8ff 0,#fff 80%)}
+.game-problem{color:#26325b}
+.game-choice,.number-pad button,.count-play>button:not(.primary){border-color:#dce4f5;box-shadow:0 3px 0 #e1e6f1}
+.drop-monster{border-color:#9aabeb;background:#eef1ff}
+.count-play b{color:#34436e}
+.parent-heading{background:#e8edff;border:1px solid #dce4fc}
+.parent-card h3,.setting-title{color:#26325b}
+.difficult{background:#eef1ff}
+.setting-row{border-color:#e7ebf5}
+.setting-row select,.name-input{border-color:#dce4f5;color:#34436e}
+.privacy-note{background:#eef1ff;color:#647198}
+@media(max-width:780px){.hero{border-radius:24px}.hero-copy{padding-left:24px}.world-card{height:80px}.bottom-callout{border-radius:18px}.game-stage{border-radius:22px}}
